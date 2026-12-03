@@ -4,6 +4,7 @@ import { growthSolutions } from './growthSolutions';
 import { enrichServicePages } from './v4';
 export const brand = {
   name: 'Slickk Digital Solutions',
+  founder: 'Md Shiyam Talukder',
   url: 'https://slickk.online',
   email: 'info@slickk.online',
   tagline: 'Design with purpose. Technology that works.',
@@ -87,7 +88,7 @@ const servicePages: AgencyPage[] = services.map((service) => ({
 export const agencyPages: AgencyPage[] = [
   { slug: 'about', title: 'About Slickk', label: 'Our story', intro: 'A Bangladesh-based technology and digital growth business, built to make better digital solutions more accessible.', description: 'Learn about Slickk, our mission, values and approach to software development and digital growth services in Bangladesh and beyond.',
     sections: [
-      { title: 'Who we are', text: 'Slickk Digital Solutions is an independent practice led by a solo founder in Bangladesh. We combine focused visual design and practical technology for local and international inquiries. Project capabilities, availability and any specialist support are confirmed before work is accepted.' },
+      { title: 'Who we are', text: 'Md Shiyam Talukder founded Slickk Digital Solutions in Dhaka, Bangladesh. He leads the studio’s website and software work and is the point of contact for project scoping and delivery. Before a project starts, you’ll know who is doing the work and what the written scope covers.' },
       { title: 'Our mission', text: 'To make professional digital technology and growth solutions accessible to businesses of different sizes.' },
       { title: 'Our vision', text: 'To become a trusted international technology partner known for useful software, thoughtful design, and measurable business value.' },
       { title: 'How we work', text: 'We value transparency, innovation, reliability, continuous improvement and customer ownership. Client requirements and delivery terms are recorded before a project begins.' },
@@ -104,8 +105,8 @@ export const agencyPages: AgencyPage[] = [
       { title: 'Operations dashboard concept — demonstration', text: 'A sample project brief outlining how a business dashboard could organize reports and internal workflows. This is not a deployed client product.', items: ['Role-based dashboard design idea', 'Workflow automation concept', 'Reporting and data quality plan'] },
       { title: 'Local SEO strategy concept — demonstration', text: 'An example roadmap covering website structure, page intent and technical improvements. Rankings and outcomes are not represented as real results.', items: ['Search-intent mapping', 'Technical checklist', 'Measurement plan'] },
     ] },
-  { slug: 'pricing', title: 'Services & Pricing', label: 'Transparent starting points', intro: 'Clear starting prices for common services, with tailored quotes for projects that require discovery.', description: 'View Slickk provisional starting prices in BDT for business websites, SEO, website maintenance and custom development.',
-    sections: [{ title: 'How quotes work', text: 'Prices are provisional starting points, not fixed offers or established market rates. Each proposal sets out scope, schedule, deliverables, payment terms, revisions and any extra third-party costs. After you submit, Slickk reviews your brief and follows up by email. An international quote states currency and payment terms before work starts.' },
+  { slug: 'pricing', title: 'Services & Pricing', label: 'Transparent starting points', intro: 'Clear starting prices for common services, with tailored quotes for projects that require discovery.', description: 'Compare BDT starting prices for logos, branding, brochures, business websites and social creative, plus custom SEO and development quotes.',
+    sections: [{ title: 'How quotes work', text: 'Listed packages have starting prices. The written quote confirms the final price, start date and delivery schedule. Each proposal sets out scope, schedule, deliverables, payment terms, revisions and any extra third-party costs. After you submit, Slickk reviews your brief and follows up by email. An international quote states currency and payment terms before work starts.' },
       { title: 'International projects', text: 'International inquiries receive individual written quotes. Currency and payment method will be confirmed before engagement.' }] },
   { slug: 'privacy', title: 'Privacy Policy', label: 'Privacy and data handling', intro: 'How Slickk intends to handle information provided when you contact us.', description: 'How SLICKK handles secure inquiries, optional first-party analytics and data-handling requests.', legal: true,
     sections: [
@@ -144,7 +145,7 @@ export const detailedServices: AgencyPage[] = [
     {title:'The challenge',text:'A logo should feel recognizable across storefronts, websites, packaging and smaller mobile displays. Good design starts by understanding the audience and competitive context.'},
     {title:'What we can deliver',text:'Discovery brief, concepts, refinement, version variations and final export formats agreed in writing.',items:['Initial concept exploration','Color and monochrome usage','PNG and JPG; vector file when created','Revision scope and use guidance']},
     {title:'Our design process',text:'Brief → references and strategic direction → concept review → refinement → approved export. Timelines depend on feedback and complexity.'},
-    {title:'Pricing & next step',text:'Logo Essentials is an illustrative launch package from ৳2,000; the written proposal confirms deliverables, file formats and revision rounds.'}
+    {title:'Pricing & next step',text:'Logo Essentials starts at ৳2,000; the written proposal confirms deliverables, file formats and revision rounds.'}
   ]},
   { slug:'brochure-design', title:'Corporate Brochure Design', label:'Corporate design', intro:'Clear, carefully paced documents that explain your business and make a professional impression.', description:'Slickk corporate brochure design service in Bangladesh for company introductions, products and B2B communication.', sections:[
     {title:'Where brochures help',text:'Corporate introductions, trade discussions, sales meetings, proposals and event marketing often benefit from a coherent print or digital brochure.'},

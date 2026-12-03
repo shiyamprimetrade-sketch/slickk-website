@@ -34,8 +34,8 @@ export function enrichServicePages(pages: AgencyPage[]) {
       { title: 'Who this is for', text: brief.audience },
       { title: 'The business problem', text: brief.problem },
       { title: 'Your project handover', text: 'The written proposal selects the exact deliverables and responsibilities for your project.', items: brief.outputs },
-      { title: 'Scope and pricing', text: brief.pricing },
-      { title: 'A practical working process', text: 'First we clarify the brief and inspect what already exists. Then we agree scope, create a direction, review progress and test the deliverables. Final handover follows the acceptance criteria, not an unverified promise of business results.' },
+      ...(page.slug === 'web-development' || page.slug === 'logo-design' ? [] : [{ title: 'Scope and pricing', text: brief.pricing }]),
+      ...(page.slug === 'web-development' || page.slug === 'website-development' ? [] : [{ title: 'A practical working process', text: 'First we clarify the brief and inspect what already exists. Then we agree scope, create a direction, review progress and test the deliverables. Final handover follows the agreed acceptance criteria.' }]),
     );
     serviceFaqs[page.slug] = [brief.faq, ['What should I send for a quote?', `Describe your ${page.title.toLowerCase()} requirements, audience, existing assets, budget range and preferred timing. Do not send credentials or private customer data.`]];
   }

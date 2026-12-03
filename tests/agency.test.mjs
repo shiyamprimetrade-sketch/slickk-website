@@ -84,7 +84,7 @@ test('six service silos have homepage paths and reciprocal detail links', async 
       assert.ok(breadcrumbs.itemListElement.some(item => item.item === `https://slickk.online${parentPath}`));
     }
   }
-  assert.match(home('h1').text(), /websites and branding for small businesses/i);
+  assert.match(home('h1').text(), /Business websites.*for small teams/i);
   assert.match(home('.hero-copy .lead').text(), /small businesses in Bangladesh and abroad/i);
 });
 
@@ -146,7 +146,7 @@ test('server verifies Turnstile and only sends to configured recipient (mocked)'
 
 test('V2 creative disciplines and case-study routes are present with no fictitious client endorsements',async()=>{
  const home=await readFile('dist/index.html','utf8');
- assert.match(home,/We Design\./);assert.match(home,/We Elevate\./);
+ assert.match(home,/Up to five pages from ৳10,000/);
  assert.match(home,/branding-graphic-design/);assert.match(home,/brochure-design/);
  const portfolio=await readFile('dist/portfolio/index.html','utf8');
  assert.match(portfolio,/Demonstration project gallery/);
