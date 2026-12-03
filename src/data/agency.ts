@@ -88,7 +88,7 @@ const servicePages: AgencyPage[] = services.map((service) => ({
 export const agencyPages: AgencyPage[] = [
   { slug: 'about', title: 'About Slickk', label: 'Our story', intro: 'A Bangladesh-based technology and digital growth business, built to make better digital solutions more accessible.', description: 'Learn about Slickk, our mission, values and approach to software development and digital growth services in Bangladesh and beyond.',
     sections: [
-      { title: 'Who we are', text: 'Md Shiyam Talukder founded Slickk Digital Solutions in Dhaka, Bangladesh. He leads the studio’s website and software work and is the point of contact for project scoping and delivery. Before a project starts, you’ll know who is doing the work and what the written scope covers.' },
+      { title: 'Who we are', text: 'Md Shiyam Talukder is an entrepreneur based in Dhaka, Bangladesh. He has built several startup ventures and worked with Rogers Telecommunications in Canada. His background also includes client-side work with established organizations under confidentiality agreements.' },
       { title: 'Our mission', text: 'To make professional digital technology and growth solutions accessible to businesses of different sizes.' },
       { title: 'Our vision', text: 'To become a trusted international technology partner known for useful software, thoughtful design, and measurable business value.' },
       { title: 'How we work', text: 'We value transparency, innovation, reliability, continuous improvement and customer ownership. Client requirements and delivery terms are recorded before a project begins.' },
